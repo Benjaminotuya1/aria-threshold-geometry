@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.zip
+
+# manuscript text and submission materials are not mirrored in this public repository
+002_model/build_manuscript.py
+002_model/build_supplementary.py
+002_model/build_highlights.py
+002_model/build_cover_letter.py
+002_model/build_cover_letter_mvr.py
+002_model/make_ref_audit.py
+002_model/_audit.py
+002_model/_probe.py
+002_model/_indent_abs.py
+002_model/results/ref_audit.csv
+001_literature/
+003_manuscript/
+00_SCOPING.md
